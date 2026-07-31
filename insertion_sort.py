@@ -1,6 +1,6 @@
 # -----------------------------------------
 # Program: Insertion Sort
-# Author: Devalakshmi Mohandas
+# Author: Kailasnath AJ
 # Description:
 # This program sorts an array using the
 # Insertion Sort algorithm.
